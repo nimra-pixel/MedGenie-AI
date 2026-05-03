@@ -43,7 +43,7 @@ streamlit run app.py
 ```
 
 **4. Open in browser**
-http://localhost:8501
+https://medgenie-ai-t8hpbrt7pft5knxogdl3vw.streamlit.app/
 
 ---
 
