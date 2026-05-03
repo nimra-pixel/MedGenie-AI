@@ -58,8 +58,6 @@ http://localhost:8501
 ---
 
 ## 📂 Project Structure
+<img width="1140" height="160" alt="image" src="https://github.com/user-attachments/assets/38651c27-9c5c-4c1b-832d-b10f471b6756" />
+
  
-medgenie-ai/
-├── app.py              # Main Streamlit application
-├── requirements.txt    # Dependencies
-└── README.md           # This file
